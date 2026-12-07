@@ -1,6 +1,4 @@
-```php
 <?php
-// 1. Vytvoreni promennych
 $jmeno = "Eliska Prochazkova";
 $vek = 17;
 $trida = "2. rocnik IT";
@@ -8,10 +6,7 @@ $vyska = 1.70;
 $student = true;
 $jazyk = "Java";
 
-/*
-Tato cast obsahuje udaje o studentovi.
-Kazda promenna ma svuj datovy typ.
-*/
+
 ?>
 
 <!DOCTYPE html>
